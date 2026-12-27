@@ -1,3 +1,5 @@
+> **Archival.** Last commit Oct 13, 2016. Singularity is now Apptainer. The Stanford Box demo link may be dead. Homebrew cask and Vagrant steps are obsolete. Record: PLOS ONE 2017, Enhancing reproducibility in scientific computing: Metrics and registry for Singularity containers. Do not use this repo as a current quick start.
+
 # Reproducibility via [Singularity](https://github.com/gmkurtzer/singularity)
 
 <a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.
